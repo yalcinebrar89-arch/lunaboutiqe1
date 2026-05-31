@@ -1,0 +1,304 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Verdana, sans-serif;
+    background: color #faf7f5;;
+}
+
+header{
+    background-color:#8aa399;
+    color:white;
+    padding:20px;
+}
+
+header h1{
+    text-align:center;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f5ede6;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px;
+}
+
+footer{
+    background-color: #8aa399;
+    color:black;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    background-color:#8aa399;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:5px;
+
+}
+
+.btn:hover{
+    background-color:#70867c;
+}
+.featured{
+    width:90%;
+    margin:auto;
+    text-align:center;
+    padding:50px 0;
+}
+
+.featured h2{
+    margin-bottom:30px;
+}
+
+.product-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.product-card{
+    background:white;
+    width:250px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.product-card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.product-card h3{
+    margin-top:15px;
+}
+
+.product-card p{
+    margin-top:10px;
+    font-weight:bold;
+}
+@media screen and (max-width:768px){}
+
+
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .product-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hero h2{
+        font-size:28px;
+    }
+     .detail-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+
+.product-card{
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+}
+.detail-container{
+    width:90%;
+    margin:50px auto;
+    display:flex;
+    gap:40px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.detail-image{
+    flex:1;
+}
+
+.detail-image img{
+    width:100%;
+    max-width:500px;
+    border-radius:10px;
+}
+
+.detail-info{
+    flex:1;
+}
+
+.detail-info h2{
+    margin-bottom:20px;
+}
+
+.detail-info h3{
+    color:#8aa399;
+    margin-bottom:20px;
+}
+
+.detail-info p{
+    line-height:1.8;
+    margin-bottom:25px;
+}
+.cart{
+    width:80%;
+    margin:50px auto;
+    text-align:center;
+}
+
+.cart table{
+    width:100%;
+    border-collapse:collapse;
+    margin:30px 0;
+}
+
+.cart th,
+.cart td{
+    border:1px solid #ddd;
+    padding:15px;
+}
+
+.cart th{
+    background-color:#8aa399;
+    color:white;
+}
+
+.cart h3{
+    margin-bottom:20px;
+}
+.contact{
+    width:70%;
+    margin:50px auto;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:25px;
+}
+
+.contact form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact input,
+.contact textarea{
+    margin-bottom:15px;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact button{
+    background-color:#8aa399;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.contact button:hover{
+    background-color:#70867c;
+}
+.delete-btn{
+    background-color:#c95d5d;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.delete-btn:hover{
+    background-color:#a94444;
+}
+.quiz{
+    width:80%;
+    margin:50px auto;
+    text-align:center;
+}
+
+.quiz-btn{
+    display:block;
+    margin:10px auto;
+    padding:12px;
+    width:250px;
+    border:none;
+    background-color:#8aa399;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.quiz-btn:hover{
+    background-color:#70867c;
+}
+.quiz{
+    width:80%;
+    margin:50px auto;
+    text-align:center;
+}
+
+.quiz button{
+    display:block;
+    width:300px;
+    margin:10px auto;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    background-color:#8aa399;
+    color:white;
+}
+
+.dogru{
+    background-color:green !important;
+}
+
+.yanlis{
+    background-color:red !important;
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepetim</title>
+
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>Luna Boutique</h1>
+
+    <nav>
+        <a href="../index.html">Ana Sayfa</a>
+        <a href="urunler.html">Ürünler</a>
+        <a href="sepet.html">Sepet</a>
+        <a href="iletisim.html">İletişim</a>
+    </nav>
+
+</header>
+
+<section class="cart">
+
+    <h2>Sepetim</h2>
+
+    <table>
+
+        <tr>
+            <th>Ürün</th>
+            <th>Fiyat</th>
+        </tr>
+
+        <tr>
+            <td>Çiçek Desenli Elbise</td>
+            <td>899 TL</td>
+        </tr>
+
+        <tr>
+            <td>Oversize Gömlek</td>
+            <td>699 TL</td>
+        </tr>
+
+    </table>
+<table>
+
+  <table>
+
+    <tr>
+        <th>Ürün</th>
+        <th>Fiyat</th>
+        <th>İşlem</th>
+    </tr>
+
+    <tr id="urun1">
+        <td>Çiçek Desenli Elbise</td>
+        <td>899 TL</td>
+        <td>
+            <button onclick="sil('urun1',899)" class="delete-btn">
+                Sil
+            </button>
+        </td>
+    </tr>
+
+    <tr id="urun2">
+        <td>Oversize Gömlek</td>
+        <td>699 TL</td>
+        <td>
+            <button onclick="sil('urun2',699)" class="delete-btn">
+                Sil
+            </button>
+        </td>
+    </tr>
+
+</table>
+
+<h3>
+Toplam:
+<span id="toplam">1598</span> TL
+</h3>
+
+<button onclick="siparisTamamla()" class="btn">
+    Alışverişi Tamamla
+</button>
+</table>
+
+
+   
+</section>
+
+<footer>
+    <p>Luna Boutique © 2026</p>
+</footer>
+<script src="../scripts/myscript.js"></script>
+</body>
+</html>
